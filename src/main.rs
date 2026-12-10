@@ -9,4 +9,5 @@ fn main() {
     println!("My name is {} and I am {} years old.", name, age);
 
     let name2 = "Nathan";
+
 }
