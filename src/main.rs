@@ -33,8 +33,31 @@ UpperCamelCase:	Person, Direction	Structs and enums (you will learn about them l
 
     let first_name = "John";
     let mut age = 30;
+    println!("Before: {}", age);
     age = 31;
     println!("My name is {} and I am {} years old.", first_name, age);
+
+    /*
+    Numbers
+Number types are divided into two groups: integer types and floating point types.
+
+Integers (i32 and u32)
+Integer types are used to store whole numbers without decimals.
+
+Two common integer types are i32 and u32:
+
+i32 can store positive and negative whole numbers
+u32 can only store zero or positive whole numbers
+     */
+
+    /*
+    DATA TYPES:!!!!
+    let my_num: i32 = 5;          // integer
+    let my_double: f64 = 5.99;    // float
+    let my_letter: char = 'D';    // character
+    let my_bool: bool = true;     // boolean
+    let my_text: &str = "Hello";  // string
+     */
 
 
 }
