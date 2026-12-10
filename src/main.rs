@@ -8,6 +8,13 @@ fn main() {
     let age: i32 = 55;
     println!("My name is {} and I am {} years old.", name, age);
 
-    let name2 = "Nathan";
+    // learning to charge variables!
+
+    let mut x = 5;
+    println!("Before: {}", x);
+
+    x = 15;
+    println!("After: {}", x);
+
 
 }
